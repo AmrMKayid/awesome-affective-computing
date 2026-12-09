@@ -47,6 +47,7 @@
 
 
 ## Facial
+- [Weakly Supervised Learning for Facial Affective Behavior Analysis: A Review](https://doi.org/10.1109/TAFFC.2026.3677128) (IEEE Transactions on Affective Computing, 2026) — Facial expression and action unit analysis with weak annotations. [Open-access paper](https://arxiv.org/abs/2101.09858) · [Companion bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis)
 - [A comprehensive study on Facial Expressions Recognition Techniques](https://ieeexplore.ieee.org/document/7508167/)
 - [Recognizing Facial Expressions Using Deep Learning](http://cs231n.stanford.edu/reports/2017/pdfs/224.pdf)
 - [Deep learning for facial expression recognition: A step closer to a smartphone that knows your moods](https://ieeexplore.ieee.org/document/7889290/)
